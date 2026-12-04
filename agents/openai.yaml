@@ -1,0 +1,4 @@
+interface:
+  display_name: "钩织图解"
+  short_description: "根据参考图和定制尺寸设计钩织图解，校核结构与针数，导出完整长图PDF"
+  default_prompt: "使用 $wd-gouzhi，根据我的参考图和尺寸制作钩织图解，先核对测量口径和结构，再按当前确认阶段推进。"
